@@ -32,24 +32,24 @@ Screenshots show the app in demo mode with fictional data.
 
 | Family | Access | Read | Write |
 |---|---|---|---|
-| Aruba AOS-CX | REST over HTTPS, SSH | full | full |
-| ArubaOS-Switch (ProCurve) | REST, SSH; legacy devices Telnet, otherwise SNMP | full | full |
-| Aruba Instant On 1930/1960 | SNMP, web interface | full | experimental: port and VLANs, locally managed only |
-| HPE OfficeConnect | SNMP | full | read-only |
-| 2400/2500 Series | SNMP, SSH (best effort) | full | limited |
-| Dell OS9, OS10 and N-Series | SSH, Telnet | full | ports, VLANs, PoE (N-Series), routes, users, switch management |
-| Cisco Small Business (SG250/SG350, CBS, 200E) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management, routes |
-| Ruckus ICX (FastIron) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management, routes |
-| Ubiquiti EdgeSwitch | SNMP, SSH | full | ports, PoE, VLANs, users, switch management, routes |
-| Ubiquiti UniFi | SNMP, SSH | full | experimental: ports, PoE, VLANs; a controller or reboot reverts them |
-| Netgear (M series, smart switches) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management |
-| TP-Link Omada / JetStream | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management |
-| Linksys LGS | SNMP; LGS310C/328C/352C also SSH | full, experimental | experimental on LGS310C/328C/352C; otherwise read-only |
-| LANCOM LCOS SX | SNMP, SSH | full, experimental | experimental: port and VLANs |
-| D-Link DGS | SNMP | full, experimental | experimental: port and VLANs via SNMP with a write community |
-| Zyxel ZyNOS | SNMP, SSH | full, experimental | experimental; not yet verified on a device |
+| [Aruba AOS-CX](https://switchconfig.app/en/switches/aruba-aos-cx) | REST over HTTPS, SSH | full | full |
+| [ArubaOS-Switch (ProCurve)](https://switchconfig.app/en/switches/arubaos-switch-procurve) | REST, SSH; legacy devices Telnet, otherwise SNMP | full | full |
+| [Aruba Instant On 1930/1960](https://switchconfig.app/en/switches/aruba-instant-on) | SNMP, web interface | full | experimental: port and VLANs, locally managed only |
+| [HPE OfficeConnect](https://switchconfig.app/en/switches/hpe-officeconnect) | SNMP | full | read-only |
+| [2400/2500 Series](https://switchconfig.app/en/switches/procurve-2400-2500) | SNMP, SSH (best effort) | full | limited |
+| [Dell OS9, OS10 and N-Series](https://switchconfig.app/en/switches/dell-os9-os10-n-series) | SSH, Telnet | full | ports, VLANs, PoE (N-Series), routes, users, switch management |
+| [Cisco Small Business (SG250/SG350, CBS, 200E)](https://switchconfig.app/en/switches/cisco-small-business) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management, routes with safety net |
+| [Ruckus ICX (FastIron)](https://switchconfig.app/en/switches/ruckus-icx) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management, routes |
+| [Ubiquiti EdgeSwitch](https://switchconfig.app/en/switches/ubiquiti-edgeswitch) | SNMP, SSH | full | ports, PoE, VLANs, users, switch management, routes |
+| [Ubiquiti UniFi](https://switchconfig.app/en/switches/ubiquiti-unifi) | SNMP, SSH | full | experimental: ports, PoE, VLANs; a controller or reboot reverts them |
+| [Netgear (M series, smart switches)](https://switchconfig.app/en/switches/netgear) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management; models outside the manuals read-only |
+| [TP-Link Omada / JetStream](https://switchconfig.app/en/switches/tp-link-omada-jetstream) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management |
+| [Linksys LGS](https://switchconfig.app/en/switches/linksys-lgs) | SNMP; LGS310C/328C/352C also SSH | full, experimental | experimental on LGS310C/328C/352C: ports, PoE, VLANs, users; otherwise read-only |
+| [LANCOM LCOS SX](https://switchconfig.app/en/switches/lancom-lcos-sx) | SNMP, SSH | full, experimental | experimental: port and VLANs |
+| [D-Link DGS](https://switchconfig.app/en/switches/d-link-dgs) | SNMP | full, experimental | experimental: port and VLANs via SNMP with a write community |
+| [Zyxel ZyNOS](https://switchconfig.app/en/switches/zyxel-zynos) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management, routes; not yet verified on a device |
 
-Details per family: [switchconfig.app/en/#familien](https://switchconfig.app/en/#familien)
+Details per family: [switchconfig.app/en/switches/](https://switchconfig.app/en/switches/)
 
 ## Install
 
@@ -73,11 +73,11 @@ Details and ordering: [switchconfig.app/en/pricing](https://switchconfig.app/en/
 
 ## Guides
 
-- [Managing Aruba switches without Central](https://switchconfig.app/en/guides/manage-aruba-switches-without-central)
-- [Create a VLAN on multiple Aruba switches](https://switchconfig.app/en/guides/create-vlan-on-multiple-aruba-switches)
-- [Find a MAC address: which switch port is a device on?](https://switchconfig.app/en/guides/find-mac-address-port-aruba-switch)
-- [Back up and compare switch configurations](https://switchconfig.app/en/guides/back-up-and-compare-aruba-configuration)
-- [Managing a mixed-vendor switch network](https://switchconfig.app/en/guides/manage-mixed-vendor-switch-network)
+- [Managing a mixed-vendor switch network centrally: Aruba, Cisco, Dell, Ruckus and Ubiquiti in one tool](https://switchconfig.app/en/guides/manage-mixed-vendor-switch-network)
+- [Find a client or access point: from the IP address to the switch port](https://switchconfig.app/en/guides/find-device-by-ip-or-mac-switch-port)
+- [Check VLAN consistency: is a VLAN missing on a switch or uplink?](https://switchconfig.app/en/guides/check-vlan-consistency)
+- [Detect uplink utilization and port errors before the network slows down](https://switchconfig.app/en/guides/uplink-utilization-and-port-errors)
+- [PoE budget and PoE problems: when access points, cameras or phones get no power](https://switchconfig.app/en/guides/poe-budget-and-poe-problems)
 - [All guides](https://switchconfig.app/en/guides/)
 
 ## About this repository
@@ -97,8 +97,8 @@ Geräte finden, VLANs, Ports und Benutzer ändern, Konfigurationen sichern, Prob
 
 - **Voraussetzungen:** Windows 10 (ab Version 1809) oder Windows 11, 64 Bit.
 - **Ohne Lizenzschlüssel:** Free-Edition mit bis zu 5 Switches, vollem Funktionsumfang, ohne Zeitlimit und ohne Anmeldung.
-- **Editionen:** Small (bis 25 Switches, 249 € einmalig), Business (bis 100, 599 €), Unlimited (1.290 €), MSP für IT-Dienstleister (1.490 € pro Jahr).
-- **Unterstützte Switches:** 16 Gerätefamilien, siehe Tabelle oben und [switchconfig.app/#familien](https://switchconfig.app/#familien).
+- **Editionen:** Small (bis 25 Switches, 249 € einmalig), Business (bis 100 Switches, 599 € einmalig), Unlimited (unbegrenzt, 1.290 € einmalig), MSP für IT-Dienstleister (1.490 € pro Jahr).
+- **Unterstützte Switches:** 16 Gerätefamilien, siehe Tabelle oben und [switchconfig.app/switches/](https://switchconfig.app/switches/).
 - **Schreibzugriff** gibt es nur dort, wo die Schnittstelle des Herstellers ihn verlässlich erlaubt. Alles andere bleibt lesend oder ist als experimentell markiert.
 
 Dieses Repository enthält nur die Installationsdatei und die Versionshinweise; der Quelltext ist nicht öffentlich.
