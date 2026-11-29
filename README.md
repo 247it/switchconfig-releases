@@ -85,6 +85,14 @@ Details and ordering: [switchconfig.app/en/pricing](https://switchconfig.app/en/
 - [PoE calculator: work out a switch's PoE budget](https://switchconfig.app/en/tools/poe-calculator)
 - [CLI translator: switch commands for Aruba, Cisco, Dell and Ruckus](https://switchconfig.app/en/tools/cli-translator)
 
+## Comparisons
+
+- [Alternative to Aruba Central: managing switches locally](https://switchconfig.app/en/compare/aruba-central-alternative)
+- [Alternative to HPE Switch Multi-Edit (NetEdit)](https://switchconfig.app/en/compare/hpe-switch-multi-edit-alternative)
+- [Alternative to ManageEngine NCM for small and mid-sized networks](https://switchconfig.app/en/compare/manageengine-ncm-alternative)
+- [Alternative to Unimus: operating switches, not just backing them up](https://switchconfig.app/en/compare/unimus-alternative)
+- [All comparisons](https://switchconfig.app/en/compare/)
+
 ## About this repository
 
 This repository contains the installer and the release notes only; the source code is not public.
@@ -98,7 +106,7 @@ License terms: [switchconfig.app/en/terms](https://switchconfig.app/en/terms)
 **Switches von Aruba, HPE, Cisco, Dell, Ruckus, UniFi, Netgear, TP-Link, Zyxel und anderen von einem Windows-PC aus verwalten.**
 Geräte finden, VLANs, Ports und Benutzer ändern, Konfigurationen sichern, Probleme erkennen. Lokal, ohne Cloud-Konto, ohne Server.
 
-[**Download für Windows**](https://github.com/247it/switchconfig-releases/releases/latest/download/SwitchConfigApp-Setup.exe) · [Website](https://switchconfig.app/) · [Preise](https://switchconfig.app/preise) · [Ratgeber](https://switchconfig.app/ratgeber/) · [Neuerungen je Version](https://github.com/247it/switchconfig-releases/releases)
+[**Download für Windows**](https://github.com/247it/switchconfig-releases/releases/latest/download/SwitchConfigApp-Setup.exe) · [Website](https://switchconfig.app/) · [Preise](https://switchconfig.app/preise) · [Ratgeber](https://switchconfig.app/ratgeber/) · [Vergleiche](https://switchconfig.app/vergleich/) · [Neuerungen je Version](https://github.com/247it/switchconfig-releases/releases)
 
 - **Voraussetzungen:** Windows 10 (ab Version 1809) oder Windows 11, 64 Bit.
 - **Ohne Lizenzschlüssel:** Free-Edition mit bis zu 5 Switches, vollem Funktionsumfang, ohne Zeitlimit und ohne Anmeldung.
