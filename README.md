@@ -5,7 +5,7 @@ Find devices, change VLANs, ports and users, back up configurations, spot proble
 
 [**Download for Windows**](https://github.com/247it/switchconfig-releases/releases/latest/download/SwitchConfigApp-Setup.exe) · [Website](https://switchconfig.app/en/) · [Pricing](https://switchconfig.app/en/pricing) · [Guides](https://switchconfig.app/en/guides/) · [Release notes](https://github.com/247it/switchconfig-releases/releases) · [Deutsch](#deutsch)
 
-[![Dashboard of Switch Config App with switches, alerts and firmware status](https://switchconfig.app/assets/img/dashboard-full.webp)](https://switchconfig.app/en/)
+[![Dashboard of Switch Config App with switches, alerts and firmware status](https://switchconfig.app/assets/img/en/dashboard-full.webp)](https://switchconfig.app/en/)
 
 ## What it does
 
@@ -22,9 +22,9 @@ Write access exists only where the vendor interface allows it reliably. Everythi
 
 | Ports of a switch | Topology from LLDP |
 |---|---|
-| [![Port view of a switch with status, VLAN and PoE](https://switchconfig.app/assets/img/device-ports-full.webp)](https://switchconfig.app/en/#ports) | [![Network topology built from LLDP neighbours](https://switchconfig.app/assets/img/topology-full.webp)](https://switchconfig.app/en/#topologie) |
+| [![Port view of a switch with status, VLAN and PoE](https://switchconfig.app/assets/img/en/device-ports-full.webp)](https://switchconfig.app/en/#ports) | [![Network topology built from LLDP neighbours](https://switchconfig.app/assets/img/en/topology-full.webp)](https://switchconfig.app/en/#topologie) |
 | **VLAN overview across switches** | **Configuration backup with diff** |
-| [![VLAN overview across all switches](https://switchconfig.app/assets/img/vlan-overview-full.webp)](https://switchconfig.app/en/#vlans) | [![Two configuration versions compared line by line](https://switchconfig.app/assets/img/backup-diff-full.webp)](https://switchconfig.app/en/#backup) |
+| [![VLAN overview across all switches](https://switchconfig.app/assets/img/en/vlan-overview-full.webp)](https://switchconfig.app/en/#vlans) | [![Two configuration versions compared line by line](https://switchconfig.app/assets/img/en/backup-diff-full.webp)](https://switchconfig.app/en/#backup) |
 
 Screenshots show the app in demo mode with fictional data.
 
