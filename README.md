@@ -18,7 +18,7 @@ Find devices, change VLANs, ports and users, back up configurations, spot proble
 - **Mass changes and command library:** apply the same change or command package to several switches.
 - **Firmware overview and audit log:** which version runs where, and who changed what.
 
-Write access exists only where the vendor interface allows it reliably. Everything else stays read-only or is marked experimental.
+Write access exists only where the vendor interface allows it reliably. Everything else stays read-only or is marked with an asterisk (\*).
 
 | Ports of a switch | Topology from LLDP |
 |---|---|
@@ -34,20 +34,22 @@ Screenshots show the app in demo mode with fictional data.
 |---|---|---|---|
 | [Aruba AOS-CX](https://switchconfig.app/en/switches/aruba-aos-cx) | REST over HTTPS, SSH | full | full |
 | [ArubaOS-Switch (ProCurve)](https://switchconfig.app/en/switches/arubaos-switch-procurve) | REST, SSH; legacy devices Telnet, otherwise SNMP | full | full |
-| [Aruba Instant On 1930/1960](https://switchconfig.app/en/switches/aruba-instant-on) | SNMP, web interface | full | experimental: port and VLANs, locally managed only |
+| [Aruba Instant On 1930/1960](https://switchconfig.app/en/switches/aruba-instant-on) | SNMP, web interface | full | port and VLANs, locally managed only\* |
 | [HPE OfficeConnect](https://switchconfig.app/en/switches/hpe-officeconnect) | SNMP | full | read-only |
 | [2400/2500 Series](https://switchconfig.app/en/switches/procurve-2400-2500) | SNMP, SSH (best effort) | full | limited |
 | [Dell OS9, OS10 and N-Series](https://switchconfig.app/en/switches/dell-os9-os10-n-series) | SSH, Telnet | full | ports, VLANs, PoE (N-Series), routes, users, switch management |
-| [Cisco Small Business (SG250/SG350, CBS, 200E)](https://switchconfig.app/en/switches/cisco-small-business) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management, routes with safety net |
-| [Ruckus ICX (FastIron)](https://switchconfig.app/en/switches/ruckus-icx) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management, routes |
+| [Cisco Small Business (SG250/SG350, CBS, 200E)](https://switchconfig.app/en/switches/cisco-small-business) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management, routes with safety net\* |
+| [Ruckus ICX (FastIron)](https://switchconfig.app/en/switches/ruckus-icx) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management, routes\* |
 | [Ubiquiti EdgeSwitch](https://switchconfig.app/en/switches/ubiquiti-edgeswitch) | SNMP, SSH | full | ports, PoE, VLANs, users, switch management, routes |
-| [Ubiquiti UniFi](https://switchconfig.app/en/switches/ubiquiti-unifi) | SNMP, SSH | full | experimental: ports, PoE, VLANs; a controller or reboot reverts them |
-| [Netgear (M series, smart switches)](https://switchconfig.app/en/switches/netgear) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management; models outside the manuals read-only |
-| [TP-Link Omada / JetStream](https://switchconfig.app/en/switches/tp-link-omada-jetstream) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management |
-| [Linksys LGS](https://switchconfig.app/en/switches/linksys-lgs) | SNMP; LGS310C/328C/352C also SSH | full, experimental | experimental on LGS310C/328C/352C: ports, PoE, VLANs, users; otherwise read-only |
-| [LANCOM LCOS SX](https://switchconfig.app/en/switches/lancom-lcos-sx) | SNMP, SSH | full, experimental | experimental: port and VLANs |
-| [D-Link DGS](https://switchconfig.app/en/switches/d-link-dgs) | SNMP | full, experimental | experimental: port and VLANs via SNMP with a write community |
-| [Zyxel ZyNOS](https://switchconfig.app/en/switches/zyxel-zynos) | SNMP, SSH | full, experimental | experimental: ports, PoE, VLANs, users, switch management, routes; not yet verified on a device |
+| [Ubiquiti UniFi](https://switchconfig.app/en/switches/ubiquiti-unifi) | SNMP, SSH | full | ports, PoE, VLANs\*; a controller or reboot reverts them |
+| [Netgear (M series, smart switches)](https://switchconfig.app/en/switches/netgear) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management\*; models outside the manuals read-only |
+| [TP-Link Omada / JetStream](https://switchconfig.app/en/switches/tp-link-omada-jetstream) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management\* |
+| [Linksys LGS](https://switchconfig.app/en/switches/linksys-lgs) | SNMP; LGS310C/328C/352C also SSH | full\* | on LGS310C/328C/352C: ports, PoE, VLANs, users\*; otherwise read-only |
+| [LANCOM LCOS SX](https://switchconfig.app/en/switches/lancom-lcos-sx) | SNMP, SSH | full\* | port and VLANs\* |
+| [D-Link DGS](https://switchconfig.app/en/switches/d-link-dgs) | SNMP | full\* | port and VLANs via SNMP with a write community\* |
+| [Zyxel ZyNOS](https://switchconfig.app/en/switches/zyxel-zynos) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management, routes\*; not yet verified on a device |
+
+\* Implemented from the vendor's documentation or from device output of individual models; not verified on every model and firmware version.
 
 Details per family: [switchconfig.app/en/switches/](https://switchconfig.app/en/switches/)
 
@@ -112,7 +114,7 @@ Geräte finden, VLANs, Ports und Benutzer ändern, Konfigurationen sichern, Prob
 - **Ohne Lizenzschlüssel:** Free-Edition mit bis zu 5 Switches, vollem Funktionsumfang, ohne Zeitlimit und ohne Anmeldung.
 - **Editionen:** Small (bis 25 Switches, 249 € einmalig), Business (bis 100 Switches, 599 € einmalig), Unlimited (unbegrenzt, 1.290 € einmalig), MSP für IT-Dienstleister (1.490 € pro Jahr).
 - **Unterstützte Switches:** 16 Gerätefamilien, siehe Tabelle oben und [switchconfig.app/switches/](https://switchconfig.app/switches/).
-- **Schreibzugriff** gibt es nur dort, wo die Schnittstelle des Herstellers ihn verlässlich erlaubt. Alles andere bleibt lesend oder ist als experimentell markiert.
+- **Schreibzugriff** gibt es nur dort, wo die Schnittstelle des Herstellers ihn verlässlich erlaubt. Alles andere bleibt lesend oder ist mit einem Sternchen (\*) markiert.
 
 Dieses Repository enthält nur die Installationsdatei und die Versionshinweise; der Quelltext ist nicht öffentlich.
 Kontakt: [Kontaktformular](https://switchconfig.app/#kontakt) · Lizenzbedingungen: [switchconfig.app/agb](https://switchconfig.app/agb)
