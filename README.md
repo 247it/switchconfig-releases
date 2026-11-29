@@ -80,6 +80,11 @@ Details and ordering: [switchconfig.app/en/pricing](https://switchconfig.app/en/
 - [PoE budget and PoE problems: when access points, cameras or phones get no power](https://switchconfig.app/en/guides/poe-budget-and-poe-problems)
 - [All guides](https://switchconfig.app/en/guides/)
 
+## Free tools
+
+- [PoE calculator: work out a switch's PoE budget](https://switchconfig.app/en/tools/poe-calculator)
+- [CLI translator: switch commands for Aruba, Cisco, Dell and Ruckus](https://switchconfig.app/en/tools/cli-translator)
+
 ## About this repository
 
 This repository contains the installer and the release notes only; the source code is not public.
