@@ -16,7 +16,13 @@ Find devices, change VLANs, ports and users, back up configurations, spot proble
 - **Topology:** network map from LLDP, including access points.
 - **Backups:** save configurations manually or on a schedule and compare every version with the previous one.
 - **Mass changes and command library:** apply the same change or command package to several switches.
+- **Port templates:** a target state of access VLAN, tagged VLANs, description and PoE, applied to several ports with a preview.
+- **Access lists and access control:** edit IPv4 access lists on most families with an SSH command line; RADIUS, 802.1X and MAC authentication per port on AOS-CX and ArubaOS-Switch (display only on some other families).
+- **Firmware update:** ArubaOS-Switch (SFTP) and AOS-CX (HTTPS) receive the image from the PC; Dell, EdgeSwitch, Cisco Business, Ruckus ICX, TP-Link and some Netgear M series fetch it via TFTP. Several switches are updated from the edge to the core.
 - **Firmware overview and audit log:** which version runs where, and who changed what.
+- **App password (optional):** prompt at start, lock after idle time, additional encryption of credentials and backups.
+
+Access lists, access control and the firmware update of most families are implemented from the vendors' documentation; what has been verified on real devices is stated on the [website](https://switchconfig.app/en/) and on the page of each device family.
 
 Write access exists only where the vendor interface allows it reliably. Everything else stays read-only or is marked with an asterisk (\*).
 
