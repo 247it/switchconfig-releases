@@ -65,7 +65,7 @@ Details per family: [switchconfig.app/en/switches/](https://switchconfig.app/en/
 2. Start the app and scan your network, or add a switch by IP address.
 3. Without a license key the app runs as the **Free edition**: up to 5 switches, all features, no time limit, no sign-up.
 
-Requirements: Windows 10 (version 1809 or later) or Windows 11, 64-bit.
+Requirements: Windows 10 (version 1809 or later), Windows 11 or Windows Server 2016 or later, 64-bit.
 
 ## Editions
 
@@ -116,7 +116,7 @@ Geräte finden, VLANs, Ports und Benutzer ändern, Konfigurationen sichern, Prob
 
 [**Download für Windows**](https://github.com/247it/switchconfig-releases/releases/latest/download/SwitchConfigApp-Setup.exe) · [Website](https://switchconfig.app/) · [Preise](https://switchconfig.app/preise) · [Ratgeber](https://switchconfig.app/ratgeber/) · [Vergleiche](https://switchconfig.app/vergleich/) · [Neuerungen je Version](https://github.com/247it/switchconfig-releases/releases)
 
-- **Voraussetzungen:** Windows 10 (ab Version 1809) oder Windows 11, 64 Bit.
+- **Voraussetzungen:** Windows 10 (ab Version 1809), Windows 11 oder Windows Server ab 2016, 64 Bit.
 - **Ohne Lizenzschlüssel:** Free-Edition mit bis zu 5 Switches, vollem Funktionsumfang, ohne Zeitlimit und ohne Anmeldung.
 - **Editionen:** Small (bis 25 Switches, 249 € einmalig), Business (bis 100 Switches, 599 € einmalig), Unlimited (unbegrenzt, 1.290 € einmalig), MSP für IT-Dienstleister (1.490 € pro Jahr).
 - **Unterstützte Switches:** 16 Gerätefamilien, siehe Tabelle oben und [switchconfig.app/switches/](https://switchconfig.app/switches/).
