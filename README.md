@@ -14,6 +14,7 @@ Find devices, change VLANs, ports and users, back up configurations, spot proble
 - **VLANs across many switches:** create a VLAN on several devices at once and check whether it is missing anywhere.
 - **Find a device:** search by IP, MAC or name and get the switch, port and VLAN.
 - **Topology:** network map from LLDP, including access points.
+- **Documentation:** network documentation of all switches as HTML (PDF) or CSV, and one document per switch with system data, all ports with name or description, VLANs, PoE and LLDP neighbor.
 - **Backups:** save configurations manually or on a schedule and compare any version with the running configuration, the previous backup or any other backup.
 - **NTP and DNS servers:** set time and name servers on one switch or on several at once, with a preview of the commands per family (families with a command line; TP-Link NTP only).
 - **Mass changes and command library:** apply the same change or command package to several switches.
