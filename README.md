@@ -11,7 +11,7 @@ Find devices, change VLANs, ports and users, back up configurations, spot proble
 
 - **Discovery:** scans IP ranges and recognises switches via REST, SNMP and SSH.
 - **Ports and VLANs:** port view per switch with status, speed, PoE and VLAN membership; changes from the interface.
-- **Trunks, MTU and jumbo frames:** create trunks, change their members and dissolve them on ArubaOS-Switch and AOS-CX; MTU per port on AOS-CX and Dell OS9/OS10, jumbo frames per VLAN on ArubaOS-Switch.
+- **Trunks, MTU and jumbo frames:** create trunks, change their members and dissolve them on ArubaOS-Switch, AOS-CX, Dell and EdgeSwitch; MTU per port on AOS-CX and Dell OS9/OS10, jumbo frames per VLAN on ArubaOS-Switch.
 - **VLANs across many switches:** create a VLAN on several devices at once and check whether it is missing anywhere.
 - **Find a device:** search by IP, MAC or name and get the switch, port and VLAN.
 - **Topology:** network map from LLDP, including access points.
