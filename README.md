@@ -11,7 +11,7 @@ Find devices, change VLANs, ports and users, back up configurations, spot proble
 
 - **Discovery:** scans IP ranges and recognises switches via REST, SNMP and SSH.
 - **Ports and VLANs:** port view per switch with status, speed, PoE and VLAN membership; changes from the interface.
-- **Trunks, MTU and jumbo frames:** create trunks, change their members and dissolve them on ArubaOS-Switch, AOS-CX, Dell and EdgeSwitch; MTU per port on AOS-CX and Dell OS9/OS10, jumbo frames per VLAN on ArubaOS-Switch.
+- **Trunks, MTU and jumbo frames:** create trunks, change their members and dissolve them on ArubaOS-Switch, AOS-CX, Dell, EdgeSwitch and Instant On 1930/1960; MTU per port on AOS-CX and Dell OS9/OS10, jumbo frames per VLAN on ArubaOS-Switch.
 - **VLANs across many switches:** create a VLAN on several devices at once and check whether it is missing anywhere.
 - **Find a device:** search by IP, MAC or name and get the switch, port and VLAN.
 - **Topology:** network map from LLDP, including access points.
@@ -20,8 +20,10 @@ Find devices, change VLANs, ports and users, back up configurations, spot proble
 - **NTP and DNS servers:** set time and name servers on one switch or on several at once, with a preview of the commands per family (families with a command line; TP-Link NTP only).
 - **Mass changes and command library:** apply the same change or command package to several switches.
 - **Port templates:** a target state of access VLAN, tagged VLANs, description and PoE, applied to several ports with a preview.
-- **Access lists and access control:** edit IPv4 access lists on most families with an SSH command line; RADIUS, 802.1X and MAC authentication per port on AOS-CX and ArubaOS-Switch (display only on some other families).
-- **Firmware update:** ArubaOS-Switch (SFTP) and AOS-CX (HTTPS) receive the image from the PC; Dell, EdgeSwitch, Cisco Business, Ruckus ICX, TP-Link and some Netgear M series fetch it via TFTP. Several switches are updated from the edge to the core.
+- **Access lists and access control:** edit IPv4 access lists on most families with an SSH command line and on Instant On 1930/1960; RADIUS, 802.1X and MAC authentication per port on AOS-CX, ArubaOS-Switch, Dell, EdgeSwitch and Instant On (display only on some other families).
+- **Spanning tree, storm control and loop protection:** per port on Instant On, Dell, EdgeSwitch and Cisco Small Business, as far as the family offers it.
+- **Syslog receiver:** collects switch messages in the app or, optionally, as a Windows service without administrator rights.
+- **Firmware update:** ArubaOS-Switch (SFTP) and AOS-CX (HTTPS) receive the image from the PC; Dell, EdgeSwitch, Cisco Business, Ruckus ICX, TP-Link, Instant On 1930/1960 and some Netgear M series fetch it via TFTP. Several switches are updated from the edge to the core.
 - **Firmware overview and audit log:** which version runs where, and who changed what.
 - **App password (optional):** prompt at start, lock after idle time, additional encryption of credentials and backups.
 
@@ -43,13 +45,13 @@ Screenshots show the app in demo mode with fictional data.
 |---|---|---|---|
 | [Aruba AOS-CX](https://switchconfig.app/en/switches/aruba-aos-cx) | REST over HTTPS, SSH | full | full |
 | [ArubaOS-Switch (ProCurve)](https://switchconfig.app/en/switches/arubaos-switch-procurve) | REST, SSH; legacy devices Telnet, otherwise SNMP | full | full |
-| [Aruba Instant On 1930/1960](https://switchconfig.app/en/switches/aruba-instant-on) | SNMP, web interface | full | port and VLANs, locally managed only\* |
+| [Aruba Instant On 1930/1960](https://switchconfig.app/en/switches/aruba-instant-on) | SNMP, web interface | full | ports, PoE, VLANs, trunks, routes, access lists, access control, users; locally managed only\* |
 | [HPE OfficeConnect](https://switchconfig.app/en/switches/hpe-officeconnect) | SNMP | full | read-only |
 | [2400/2500 Series](https://switchconfig.app/en/switches/procurve-2400-2500) | SNMP, SSH (best effort) | full | limited |
-| [Dell OS9, OS10 and N-Series](https://switchconfig.app/en/switches/dell-os9-os10-n-series) | SSH, Telnet | full | ports, VLANs, PoE (N-Series), routes, users, switch management |
+| [Dell OS9, OS10 and N-Series](https://switchconfig.app/en/switches/dell-os9-os10-n-series) | SSH, Telnet | full | ports, VLANs, PoE (N-Series), routes, access control\*, spanning tree\*, users, switch management |
 | [Cisco Small Business (SG250/SG350, CBS, 200E)](https://switchconfig.app/en/switches/cisco-small-business) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management, routes with safety net\* |
 | [Ruckus ICX (FastIron)](https://switchconfig.app/en/switches/ruckus-icx) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management, routes\* |
-| [Ubiquiti EdgeSwitch](https://switchconfig.app/en/switches/ubiquiti-edgeswitch) | SNMP, SSH | full | ports, PoE, VLANs, users, switch management, routes |
+| [Ubiquiti EdgeSwitch](https://switchconfig.app/en/switches/ubiquiti-edgeswitch) | SNMP, SSH | full | ports, PoE, VLANs, routes, access control\*, spanning tree\*, storm control, users, switch management |
 | [Ubiquiti UniFi](https://switchconfig.app/en/switches/ubiquiti-unifi) | SNMP, SSH | full | ports, PoE, VLANs\*; a controller or reboot reverts them |
 | [Netgear (M series, smart switches)](https://switchconfig.app/en/switches/netgear) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management\*; models outside the manuals read-only |
 | [TP-Link Omada / JetStream](https://switchconfig.app/en/switches/tp-link-omada-jetstream) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management\* |
