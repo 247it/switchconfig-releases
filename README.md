@@ -45,7 +45,7 @@ Screenshots show the app in demo mode with fictional data.
 |---|---|---|---|
 | [Aruba AOS-CX](https://switchconfig.app/en/switches/aruba-aos-cx) | REST over HTTPS, SSH | full | full |
 | [ArubaOS-Switch (ProCurve)](https://switchconfig.app/en/switches/arubaos-switch-procurve) | REST, SSH; legacy devices Telnet, otherwise SNMP | full | full |
-| [Aruba Instant On 1930/1960](https://switchconfig.app/en/switches/aruba-instant-on) | SNMP, web interface | full | ports, PoE, VLANs, trunks, routes, access lists, access control, users; locally managed only\* |
+| [Aruba Instant On 1930/1960](https://switchconfig.app/en/switches/aruba-instant-on) | SNMP, web interface | full | ports, PoE\*, VLANs, trunks, routes, access lists, access control\*, users; locally managed only |
 | [HPE OfficeConnect](https://switchconfig.app/en/switches/hpe-officeconnect) | SNMP | full | read-only |
 | [2400/2500 Series](https://switchconfig.app/en/switches/procurve-2400-2500) | SNMP, SSH (best effort) | full | limited |
 | [Dell OS9, OS10 and N-Series](https://switchconfig.app/en/switches/dell-os9-os10-n-series) | SSH, Telnet | full | ports, VLANs, PoE (N-Series), routes, access control\*, spanning tree\*, users, switch management |
