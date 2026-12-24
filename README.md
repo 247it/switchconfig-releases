@@ -48,10 +48,10 @@ Screenshots show the app in demo mode with fictional data.
 | [Aruba Instant On 1930/1960](https://switchconfig.app/en/switches/aruba-instant-on) | SNMP, web interface | full | ports, PoE\*, VLANs, trunks, routes, access lists, access control\*, users; locally managed only |
 | [HPE OfficeConnect](https://switchconfig.app/en/switches/hpe-officeconnect) | SNMP | full | read-only |
 | [2400/2500 Series](https://switchconfig.app/en/switches/procurve-2400-2500) | SNMP, SSH (best effort) | full | limited |
-| [Dell OS9, OS10 and N-Series](https://switchconfig.app/en/switches/dell-os9-os10-n-series) | SSH, Telnet | full | ports, VLANs, PoE (N-Series), routes, access control\*, spanning tree\*, users, switch management |
+| [Dell OS9, OS10 and N-Series](https://switchconfig.app/en/switches/dell-os9-os10-n-series) | SSH, Telnet | full | ports, VLANs, PoE (N-Series), trunks\*, routes, access lists\*, access control\*, spanning tree\*, users, switch management |
 | [Cisco Small Business (SG250/SG350, CBS, 200E)](https://switchconfig.app/en/switches/cisco-small-business) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management, routes with safety net\* |
 | [Ruckus ICX (FastIron)](https://switchconfig.app/en/switches/ruckus-icx) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management, routes\* |
-| [Ubiquiti EdgeSwitch](https://switchconfig.app/en/switches/ubiquiti-edgeswitch) | SNMP, SSH | full | ports, PoE, VLANs, routes, access control\*, spanning tree\*, storm control, users, switch management |
+| [Ubiquiti EdgeSwitch](https://switchconfig.app/en/switches/ubiquiti-edgeswitch) | SNMP, SSH | full | ports, PoE, VLANs, trunks\*, routes, access lists\*, access control\*, spanning tree\*, storm control, users, switch management |
 | [Ubiquiti UniFi](https://switchconfig.app/en/switches/ubiquiti-unifi) | SNMP, SSH | full | ports, PoE, VLANs\*; a controller or reboot reverts them |
 | [Netgear (M series, smart switches)](https://switchconfig.app/en/switches/netgear) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management\*; models outside the manuals read-only |
 | [TP-Link Omada / JetStream](https://switchconfig.app/en/switches/tp-link-omada-jetstream) | SNMP, SSH | full\* | ports, PoE, VLANs, users, switch management\* |
